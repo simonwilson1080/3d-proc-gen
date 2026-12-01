@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://bdt7d74v74in0"]
+
+[ext_resource type="Material" uid="uid://c52hepuixqhv8" path="res://Materials/dirt.tres" id="1_a02cp"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a02cp"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_go701"]
+sky_material = SubResource("ProceduralSkyMaterial_a02cp")
+
+[sub_resource type="Environment" id="Environment_5a7ea"]
+background_mode = 2
+sky = SubResource("Sky_go701")
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l022t"]
+albedo_color = Color(0.45882353, 0.57254905, 0.19607843, 1)
+
+[node name="World" type="Node3D" unique_id=1205805036]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1340986213]
+environment = SubResource("Environment_5a7ea")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=263006873]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1896586134]
+use_collision = true
+size = Vector3(100, 1, 100)
+material = SubResource("StandardMaterial3D_l022t")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D" unique_id=1404214753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5621233, 1.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D" unique_id=1978341448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5621233, 1.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGBox3D" unique_id=1220557172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5621233, 1.5096765, 2)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGBox3D" unique_id=1894579527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5621233, 1.5096765, 2)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGBox3D" unique_id=62974392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5621233, 5.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGBox3D" unique_id=861150948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5621233, 3.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGBox3D" unique_id=230103971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5621233, 3.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGBox3D" unique_id=1496438949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5621233, 3.5096765, 2)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGBox3D" unique_id=693638676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5621233, 1.5096765, 2)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGBox3D" unique_id=1900360258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5621233, 1.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGBox3D" unique_id=135641416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.562123, 1.5096765, 0)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGBox3D" unique_id=1105936259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.562123, 1.5096765, -2)
+size = Vector3(2, 2, 2)
+material = ExtResource("1_a02cp")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1950065073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7562065, 4.6946115, 9.840185)
