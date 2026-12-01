@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bdt7d74v74in0"]
 
 [ext_resource type="Material" uid="uid://c52hepuixqhv8" path="res://Materials/dirt.tres" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://byvlkhynd86bm" path="res://Scenes/player.tscn" id="2_go701"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a02cp"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -91,5 +92,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.562123, 1.5096765, -2)
 size = Vector3(2, 2, 2)
 material = ExtResource("1_a02cp")
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1950065073]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7562065, 4.6946115, 9.840185)
+[node name="Player" parent="." unique_id=341789775 instance=ExtResource("2_go701")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.9766536, 0)
