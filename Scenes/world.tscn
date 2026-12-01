@@ -2,6 +2,7 @@
 
 [ext_resource type="Material" uid="uid://c52hepuixqhv8" path="res://Materials/dirt.tres" id="1_a02cp"]
 [ext_resource type="PackedScene" uid="uid://byvlkhynd86bm" path="res://Scenes/player.tscn" id="2_go701"]
+[ext_resource type="MeshLibrary" uid="uid://clxoc2snvpu85" path="res://Resources/blocks.tres" id="3_5a7ea"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a02cp"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -94,3 +95,6 @@ material = ExtResource("1_a02cp")
 
 [node name="Player" parent="." unique_id=341789775 instance=ExtResource("2_go701")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.9766536, 0)
+
+[node name="GridMap" type="GridMap" parent="." unique_id=2064139978]
+mesh_library = ExtResource("3_5a7ea")
