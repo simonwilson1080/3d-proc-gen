@@ -4,9 +4,10 @@ extends CharacterBody3D
 const SPEED = 7
 const JUMP_VELOCITY = 10
 var sensitivity = 0.007
-var gravity = 22
+var gravity = 23
 
 @onready var camera_3d: Camera3D = $Camera3D
+@onready var ray_cast_3d: RayCast3D = $Camera3D/RayCast3D
 
 
 func _ready():
@@ -26,7 +27,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y -= gravity * delta
 
 	# Handle jump.
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
+	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 
 	# Get the input direction and handle the movement/deceleration.
@@ -38,5 +39,16 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = 0
 		velocity.z = 0
+	
+	# mouse clicks
+	if Input.is_action_just_pressed("left_click"):
+		if ray_cast_3d.is_colliding():
+			if ray_cast_3d.get_collider().has_method("destroy_block"):
+				ray_cast_3d.get_collider().destroy_block(ray_cast_3d.get_collision_point() - ray_cast_3d.get_collision_normal())
+				
+	if Input.is_action_just_pressed("right_click"):
+		if ray_cast_3d.is_colliding():
+			if ray_cast_3d.get_collider().has_method("place_block"):
+				ray_cast_3d.get_collider().place_block(ray_cast_3d.get_collision_point() + ray_cast_3d.get_collision_normal(), 2)
 
 	move_and_slide()

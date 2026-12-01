@@ -21,3 +21,6 @@ mesh = SubResource("CapsuleMesh_l022t")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=2101658672]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0111322, 0)
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=458383523]
+target_position = Vector3(0, 0, -8)
