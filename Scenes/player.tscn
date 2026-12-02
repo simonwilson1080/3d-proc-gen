@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://byvlkhynd86bm"]
 
 [ext_resource type="Script" uid="uid://ukwicpl8wfb6" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="PackedScene" uid="uid://cdvoductsc5q6" path="res://flashlight.glb" id="2_flashlight"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l022t"]
 radius = 1.0
@@ -24,3 +25,20 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0111322, 0)
 
 [node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=458383523]
 target_position = Vector3(0, 0, -8)
+
+[node name="Flashlight" type="Node3D" parent="Camera3D" unique_id=1354441636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, -0.4, -0.9)
+visible = false
+
+[node name="Model" type="Node3D" parent="Camera3D/Flashlight" unique_id=1617666255]
+transform = Transform3D(3.774895e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, 3.774895e-09, 0, 0, 0)
+
+[node name="FlashlightModel" parent="Camera3D/Flashlight/Model" unique_id=1747230910 instance=ExtResource("2_flashlight")]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Camera3D/Flashlight" unique_id=1086779508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.35)
+light_color = Color(1, 0.93, 0.76, 1)
+light_energy = 3.0
+shadow_enabled = true
+spot_range = 35.0
+spot_angle = 35.0

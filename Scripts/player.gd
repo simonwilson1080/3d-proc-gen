@@ -8,6 +8,7 @@ var gravity = 23
 
 @onready var camera_3d: Camera3D = $Camera3D
 @onready var ray_cast_3d: RayCast3D = $Camera3D/RayCast3D
+@onready var flashlight: Node3D = $Camera3D/Flashlight
 
 
 func _ready():
@@ -15,6 +16,9 @@ func _ready():
 
 
 func _unhandled_input(event):
+	if event.is_action_pressed("toggle_flashlight"):
+		flashlight.visible = not flashlight.visible
+
 	if event is InputEventMouseMotion:
 		rotation.y = rotation.y - event.relative.x * sensitivity
 		camera_3d.rotation.x = camera_3d.rotation.x - event.relative.y * sensitivity
