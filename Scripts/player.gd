@@ -22,7 +22,7 @@ func _unhandled_input(event):
 	if event is InputEventMouseMotion:
 		rotation.y = rotation.y - event.relative.x * sensitivity
 		camera_3d.rotation.x = camera_3d.rotation.x - event.relative.y * sensitivity
-		camera_3d.rotation.x = clamp(camera_3d.rotation.x, deg_to_rad(-70), deg_to_rad(80))
+		camera_3d.rotation.x = clamp(camera_3d.rotation.x, deg_to_rad(-85), deg_to_rad(80))
 		
 
 func _physics_process(delta: float) -> void:
