@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://ckefs7vm7jmft" path="res://Scripts/world_generator.gd" id="3_world_generator"]
 [ext_resource type="AudioStream" uid="uid://bujniswcg6xda" path="res://minecraft-2-soundtrack.ogg" id="4_8j60k"]
 [ext_resource type="PackedScene" uid="uid://dusfb48b1il3w" path="res://Scenes/grid_map.tscn" id="4_grid_map"]
+[ext_resource type="PackedScene" uid="uid://dq3g2cc8xh0bo" path="res://Scenes/pause_menu.tscn" id="5_fo5ed"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_terrain"]
 noise_type = 3
@@ -42,3 +43,7 @@ stream = ExtResource("4_8j60k")
 volume_db = -10.947
 autoplay = true
 parameters/looping = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=222054945]
+
+[node name="PauseMenu" parent="CanvasLayer" unique_id=647205281 instance=ExtResource("5_fo5ed")]

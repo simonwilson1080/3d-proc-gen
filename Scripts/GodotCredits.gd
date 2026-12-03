@@ -27,7 +27,7 @@ var credits = [
 	],[
 		"Programming",
 		"",
-		"Quinn Olney, Simon Wilson, Sierra ?",
+		"Quinn Olney, Simon Wilson, Sierra Merrick",
 
 	],[
 		"Art",
