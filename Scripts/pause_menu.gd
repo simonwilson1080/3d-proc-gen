@@ -22,6 +22,8 @@ func esc():
 		pause()
 	elif Input.is_action_just_pressed("esc") and get_tree().paused:
 		resume()
+		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+		
 
 func _on_resume_pressed() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
