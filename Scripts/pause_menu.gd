@@ -24,8 +24,8 @@ func esc():
 		resume()
 
 func _on_resume_pressed() -> void:
-	resume()
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	resume()
 
 func _on_restart_pressed() -> void:
 	resume()
