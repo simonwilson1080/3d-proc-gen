@@ -14,6 +14,9 @@ func pause():
 	$AnimationPlayer.play("blur")
 	show()
 	
+	# Show mouse when paused
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	
 func esc():
 	if Input.is_action_just_pressed("esc") and !get_tree().paused:
 		pause()
@@ -22,6 +25,7 @@ func esc():
 
 func _on_resume_pressed() -> void:
 	resume()
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _on_restart_pressed() -> void:
 	resume()

@@ -5,7 +5,7 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l022t"]
 radius = 1.0
-height = 4.0
+height = 3.5
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_l022t"]
 radius = 1.0
@@ -21,7 +21,6 @@ script = ExtResource("1_v0iea")
 shape = SubResource("CapsuleShape3D_l022t")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1647641099]
-visible = false
 mesh = SubResource("CapsuleMesh_l022t")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=2101658672]
